@@ -1,0 +1,20 @@
+# Copy to config.toml and edit. No passwords or addresses belong in this file.
+host = "imap.gmail.com"
+# Where kept mail is saved. A synced folder such as Dropbox works.
+destination = "~/Gmail Backup"
+# Written by --find. Mark "n" in the move column for threads you do not want a copy of.
+review = "data/review.csv"
+log = "data/export-log.json"
+trash_log = "data/trash-log.json"
+sweep_log = "data/sweep-log.json"
+# --trash asks a second time about mail newer than this.
+min_age_days = 730
+
+# Used by --sweep-all, in this order. Starred mail and attachments are always skipped.
+[[sweeps]]
+search = "category:promotions"
+before = 2025-01-01
+
+[[sweeps]]
+search = "category:social"
+before = 2025-01-01
