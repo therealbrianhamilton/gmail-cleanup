@@ -112,4 +112,3 @@ Settings are in the user's own copy of [config.example.toml](config.example.toml
 - Only Gmail: the script relies on Gmail's IMAP extensions.
 - Accounts without app passwords (some work or school accounts) cannot use it.
 - Swept mail is not backed up.
-- `--find` has been tested against a stand-in server only.
