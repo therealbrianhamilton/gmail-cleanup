@@ -4,6 +4,7 @@ Back to [SPEC.md](SPEC.md).
 
 ## 2026-12-29
 
+- Removed the [SPEC](SPEC.md) note that `--find` had only run against a stand-in server. Why: it has now worked on a real mailbox.
 - [README](README.md) now opens with what the tool does and a beta, use-at-your-own-risk notice. Why: it is public.
 - Added the MIT [LICENSE](LICENSE). Why: the repository is public and others are meant to use it.
 - Made the project shareable: added `--find` and a single review file (FIND-1 to FIND-4),
