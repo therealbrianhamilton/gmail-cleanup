@@ -1,8 +1,17 @@
 # Gmail Cleanup
 
-Save the Gmail messages and attachments worth keeping to a folder on your computer, then move
-them and years of clutter to Gmail Trash. You run it yourself, on your own mailbox. It never
-deletes permanently: you have 30 days to restore anything from Trash.
+A Gmail cleanup utility that you run yourself, on your own mailbox.
+
+> **Beta. Use at your own risk.** It moves mail to Trash in bulk. Read every count and sample
+> before you type `yes`, and check your saved files before emptying Trash.
+
+- **Save attachments and messages** to local storage, or to Dropbox by saving into your synced
+  Dropbox folder. They are sorted into a folder per year, then per date and subject.
+- **Delete by attachment:** find threads with attachments, keep copies of the ones you choose,
+  then trash them.
+- **Delete by label, category or date range:** sweep old clutter without keeping copies.
+
+The script never deletes permanently: you have 30 days to restore anything from Gmail Trash.
 
 Related docs: [SPEC](SPEC.md), [Architecture](docs/ARCHITECTURE.md), [CHANGELOG](CHANGELOG.md)
 
