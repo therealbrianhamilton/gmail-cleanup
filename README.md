@@ -15,6 +15,7 @@ Related docs: [SPEC](SPEC.md), [Architecture](docs/ARCHITECTURE.md), [CHANGELOG]
 - [Helping someone else](#helping-someone-else)
 - [If something goes wrong](#if-something-goes-wrong)
 - [Development](#development)
+- [License](#license)
 
 ## What you need
 
@@ -101,3 +102,7 @@ python -m unittest discover -s tests -t . && ruff check .
 ```
 
 `ruff` is the only extra tool (`pip install ruff`).
+
+## License
+
+[MIT](LICENSE). No warranty: read the counts and samples before you type `yes`.

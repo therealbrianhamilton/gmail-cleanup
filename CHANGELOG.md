@@ -4,6 +4,7 @@ Back to [SPEC.md](SPEC.md).
 
 ## 2026-12-29
 
+- Added the MIT [LICENSE](LICENSE). Why: the repository is public and others are meant to use it.
 - Made the project shareable: added `--find` and a single review file (FIND-1 to FIND-4),
   replacing hand-built thread lists; added [config.example.toml](config.example.toml), with each
   user's `config.toml` left out of git; rewrote [SPEC.md](SPEC.md) and [README.md](README.md);
